@@ -1,6 +1,6 @@
 # Nombre del juego: Nerdjo: Sesión en el Dominio del Código
 # Integrantes: Kimberly Airam Muñoz de Alba (Código: 222698443)
-# Fecha: 20 de noviembre de 2026
+# Fecha: 29 de noviembre de 2026
 # Materia: Programación I (V2213) - Licenciatura en Creatividad Digital (CUGDL)
 
 import random
